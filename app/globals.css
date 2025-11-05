@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #3490dc;
+  --color-secondary: #2ecc71;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply antialiased text-slate-800 bg-white;
+}
+
+.container-max {
+  @apply container max-w-7xl;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-md px-5 py-2.5 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+}
+.btn-primary {
+  @apply bg-primary text-white hover:bg-blue-600 focus-visible:ring-primary;
+}
+.btn-secondary {
+  @apply bg-secondary text-white hover:bg-emerald-600 focus-visible:ring-secondary;
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900;
+}
+.section-subtitle {
+  @apply mt-2 text-slate-600 max-w-2xl;
+}
+
+.card {
+  @apply rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition bg-white;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full bg-blue-50 text-primary px-3 py-1 text-xs font-semibold;
+}
